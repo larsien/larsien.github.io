@@ -1,0 +1,2 @@
+Sitemap: https://larsien.github.io/boorini/sitemap.xml
+Sitemap: https://larsien.github.io/realtorfinder/sitemap.xml
