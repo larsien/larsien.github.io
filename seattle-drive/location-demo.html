@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>Seattle Drive · Android location service demonstration</title>
+<style>
+:root{color-scheme:light dark;--ink:#102139;--paper:#fcfdff;--link:#0056c4;--line:#dbe4ed}
+@media(prefers-color-scheme:dark){:root{--ink:#f0f5ff;--paper:#0e1521;--link:#91c4ff;--line:#30415c}}
+*{box-sizing:border-box}
+body{margin:auto;max-width:57rem;background:var(--paper);color:var(--ink);font:1.04rem/1.55 system-ui,sans-serif;padding:1.4rem}
+header{border-bottom:1px solid var(--line);padding-bottom:1rem}
+main{display:grid;grid-template-columns:minmax(15rem,21rem) 1fr;align-items:center;gap:2rem;margin:1.6rem 0}
+video{width:100%;max-height:75vh;background:#000;border-radius:.9rem}
+h1{font-size:clamp(1.8rem,4vw,2.5rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 .8rem}
+ol{padding-left:1.3rem}li{margin:.65rem 0}time{font-variant-numeric:tabular-nums;font-weight:600}
+a{color:var(--link);text-underline-offset:.18em}
+@media(max-width:43rem){main{grid-template-columns:1fr;gap:1rem}video{max-height:58vh}}
+</style>
+</head>
+<body>
+<header><strong>Seattle Drive</strong> · Android 1.2.0 (1)</header>
+<main>
+<video width="720" height="1280" style="height:auto" controls playsinline preload="metadata" aria-label="Simulated drive on Android 14" aria-describedby="steps">
+<source src="Android-location-demo.mp4" type="video/mp4">
+<a href="Android-location-demo.mp4">Open the video</a>
+</video>
+<article>
+<h1>Location during a drive</h1>
+<p>The foreground service keeps checking speed, direction and distance to listed camera sites when the driver switches to another app. Delayed fixes could arrive after the driver has passed a site.</p>
+<p>This silent video uses simulated GPS on an Android 14 emulator. All locations are processed on the device.</p>
+<ol id="steps">
+<li><time datetime="PT0S">0:00</time> Start Drive shows how location is used. The user allows precise location while using the app and enables notifications.</li>
+<li><time datetime="PT14S">0:14</time> The app receives a position and shows a school zone camera ahead.</li>
+<li><time datetime="PT22S">0:22</time> Android Settings comes to the foreground. The ongoing notification shows the drive status and an End Drive action.</li>
+<li><time datetime="PT30S">0:30</time> The user returns and taps End Drive. GPS turns off and the drive notification disappears.</li>
+</ol>
+<a href="Android-location-demo.mp4">Open MP4 directly</a> · <a href="privacy-policy.html">Privacy policy</a>
+</article>
+</main>
+</body>
+</html>
